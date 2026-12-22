@@ -18,10 +18,6 @@ export default function Footer() {
                     <p className="font-editorial italic text-[26px] text-ink leading-none m-0">
                         Signed<span className="text-ed-blue">,</span> Oche.
                     </p>
-                    <div className="mt-3 flex items-center justify-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-ink-soft">
-                        <span className="ed-live-dot" aria-hidden="true" />
-                        All systems operational
-                    </div>
                 </div>
 
                 {/* Right: elsewhere */}
@@ -60,7 +56,6 @@ export default function Footer() {
                     <Link href="/learn" className="hover:text-ink">Classes</Link>
                     <Link href="/music" className="hover:text-ink">Music</Link>
                     <Link href="/guestbook" className="hover:text-ink">Guestbook</Link>
-                    <Link href="/resources" className="hover:text-ink">Resources</Link>
                     <Link href="/game" className="hover:text-ink">Arcade</Link>
                 </div>
             </nav>

@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 /* ============================================================
-   Editorial design tokens — used by the redesigned homepage and
+   Editorial design tokens: used by the redesigned homepage and
    any surface that opts in with `editorial-surface`.
    ============================================================ */
 :root {

@@ -19,8 +19,12 @@ export default function Reactions({ slug }) {
       .then(setCounts)
       .catch(() => {});
 
-    const saved = localStorage.getItem(`reactions-${slug}`);
-    if (saved) setReacted(JSON.parse(saved));
+    try {
+      const saved = localStorage.getItem(`reactions-${slug}`);
+      if (saved) setReacted(JSON.parse(saved));
+    } catch {
+      /* storage unavailable */
+    }
   }, [slug]);
 
   const handleReaction = async (reaction) => {
@@ -31,7 +35,11 @@ export default function Reactions({ slug }) {
 
     const newReacted = { ...reacted, [reaction]: true };
     setReacted(newReacted);
-    localStorage.setItem(`reactions-${slug}`, JSON.stringify(newReacted));
+    try {
+      localStorage.setItem(`reactions-${slug}`, JSON.stringify(newReacted));
+    } catch {
+      /* storage unavailable */
+    }
 
     try {
       const res = await fetch(`/api/reactions?slug=${slug}`, {
@@ -39,29 +47,35 @@ export default function Reactions({ slug }) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ reaction }),
       });
-      const data = await res.json();
-      setCounts(data);
+      setCounts(await res.json());
     } catch {}
   };
 
   return (
-    <div className="flex flex-wrap justify-center gap-2 sm:gap-3">
-      {Object.entries(REACTION_EMOJIS).map(([key, { emoji, label }]) => (
-        <button
-          key={key}
-          onClick={() => handleReaction(key)}
-          disabled={reacted[key]}
-          title={label}
-          className={`relative flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-full text-sm font-medium transition-all ${
-            reacted[key]
-              ? 'bg-gray-100 dark:bg-gray-700 text-gray-400 cursor-default'
-              : 'bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-600 hover:border-gray-400 dark:hover:border-gray-400 hover:scale-110 active:scale-95 cursor-pointer shadow-sm'
-          } ${animating === key ? 'animate-bounce' : ''}`}
-        >
-          <span className={`text-lg ${animating === key ? 'animate-ping' : ''}`}>{emoji}</span>
-          <span className="tabular-nums">{counts[key] || 0}</span>
-        </button>
-      ))}
+    <div className="flex flex-wrap justify-center gap-2">
+      {Object.entries(REACTION_EMOJIS).map(([key, { emoji, label }]) => {
+        const count = counts[key] || 0;
+        const done = !!reacted[key];
+        return (
+          <button
+            key={key}
+            onClick={() => handleReaction(key)}
+            disabled={done}
+            title={label}
+            aria-label={count > 0 ? `${label}: ${count}` : label}
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full border font-mono text-[12px] transition-all ${
+              done
+                ? 'border-ink text-ink cursor-default'
+                : 'border-rule-strong text-ink-soft hover:border-ink hover:-translate-y-0.5 active:scale-95'
+            } ${animating === key ? 'animate-bounce' : ''}`}
+            style={done ? { background: 'color-mix(in oklab, var(--paper-2) 70%, transparent)' } : undefined}
+          >
+            <span className="text-[16px] leading-none">{emoji}</span>
+            {/* Only show a number once there is one: a row of zeros reads as an empty room */}
+            {count > 0 && <span className="tabular-nums">{count}</span>}
+          </button>
+        );
+      })}
     </div>
   );
 }

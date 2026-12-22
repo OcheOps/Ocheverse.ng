@@ -72,7 +72,6 @@ export default function CommandPalette() {
                         <Item onSelect={() => runCommand(() => router.push('/music'))} icon="🎵">Music</Item>
                         <Item onSelect={() => runCommand(() => router.push('/stack'))} icon="🛠️">Tech Stack</Item>
                         <Item onSelect={() => runCommand(() => router.push('/guestbook'))} icon="📝">Guestbook</Item>
-                        <Item onSelect={() => runCommand(() => router.push('/resources'))} icon="📚">Resources</Item>
                         <Item onSelect={() => runCommand(() => router.push('/game'))} icon="🐍">Snake Game</Item>
                         <Item onSelect={() => runCommand(() => router.push('/2048'))} icon="🔢">2048 Game</Item>
                     </Command.Group>

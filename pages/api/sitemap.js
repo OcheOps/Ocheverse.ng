@@ -12,7 +12,6 @@ const staticPages = [
   { path: "/speaking", priority: "0.6", changefreq: "monthly" },
   { path: "/now", priority: "0.7", changefreq: "monthly" },
   { path: "/learn", priority: "0.6", changefreq: "monthly" },
-  { path: "/resources", priority: "0.6", changefreq: "monthly" },
   { path: "/music", priority: "0.6", changefreq: "weekly" },
   { path: "/stack", priority: "0.5", changefreq: "monthly" },
   { path: "/guestbook", priority: "0.5", changefreq: "daily" },

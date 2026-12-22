@@ -58,7 +58,6 @@ export default function Navbar() {
     const moreLinks = [
         { name: 'Music', path: '/music' },
         { name: 'Guestbook', path: '/guestbook' },
-        { name: 'Resources', path: '/resources' },
     ];
 
     return (

@@ -2,6 +2,7 @@ import Head from "next/head";
 import Link from "next/link";
 import { useState } from "react";
 import { createParser, parseFeedResilient } from "../lib/rssParser";
+import { fetchNow } from "../lib/now";
 import * as cheerio from "cheerio";
 
 // ------- data helpers -------
@@ -64,9 +65,22 @@ export async function getStaticProps() {
     .map((p) => p.title)
     .filter(Boolean);
 
+  // "What I'm doing now" from the /now gist: same source as the /now page
+  const now = await fetchNow();
+  const TONE = { Building: "deploy", Shipping: "deploy", Learning: "read", Reading: "read",
+                 Listening: "listen", Life: "listen", Playing: "listen", Broken: "broken" };
+  const press = now.sections
+    .filter((sec) => sec.items && sec.items.length)
+    .flatMap((sec) => sec.items.slice(0, 2).map((text) => ({ eb: sec.title, tone: TONE[sec.title] || "read", text })))
+    .slice(0, 8);
+  const building = now.sections.find((sec) => sec.title === "Building")?.items?.[0] || null;
+
   return {
     props: {
       featured,
+      press,
+      building,
+      nowMeta: { lastUpdated: now.lastUpdated || null, location: now.location || null },
       ocheverseLatest,
       bpurLatest,
       totals: { ocheverse: ocheversePosts.length, bpur: bpurPosts.length },
@@ -107,7 +121,7 @@ const splitWords = (text) =>
     )
   );
 
-export default function Home({ featured, ocheverseLatest, bpurLatest, totals, marquee }) {
+export default function Home({ featured, ocheverseLatest, bpurLatest, totals, marquee, press = [], building, nowMeta }) {
   // Which publication is the cover story right now?
   // Default to whichever has a fresher post.
   const initialTab = (() => {
@@ -327,19 +341,25 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
                     </div>
                   </Link>
                 )}
-                {/* Shipping status card */}
-                <div
-                  className="border border-rule-strong p-4 font-mono text-[11.5px] leading-relaxed"
-                  style={{ background: "color-mix(in oklab, var(--paper-2) 60%, transparent)" }}
-                >
-                  <div className="flex items-center gap-2 text-ink font-semibold uppercase tracking-[0.12em] mb-2 pb-1.5 border-b border-dashed border-rule-strong">
-                    <span className="ed-live-dot" aria-hidden="true" />
-                    Shipping
-                  </div>
-                  <div className="text-ink-soft normal-case tracking-normal">
-                    <strong className="text-ink font-semibold">Homepage v2</strong> live · self-hosted runner over Tailscale
-                  </div>
-                </div>
+                {/* Currently building: from the /now gist */}
+                {building && (
+                  <Link
+                    href="/now"
+                    className="border border-rule-strong p-4 font-mono text-[11.5px] leading-relaxed hover:-translate-y-0.5 transition-transform"
+                    style={{ background: "color-mix(in oklab, var(--paper-2) 60%, transparent)" }}
+                  >
+                    <div className="flex items-center gap-2 text-ink font-semibold uppercase tracking-[0.12em] mb-2 pb-1.5 border-b border-dashed border-rule-strong">
+                      <span className="inline-block w-2 h-2 rounded-full" style={{ background: "var(--green)" }} aria-hidden="true" />
+                      Currently building
+                    </div>
+                    <div className="text-ink normal-case tracking-normal">{building}</div>
+                    {nowMeta?.lastUpdated && (
+                      <div className="mt-2 text-[10px] uppercase tracking-[0.14em] text-ink-soft">
+                        Updated {nowMeta.lastUpdated} · more on /now →
+                      </div>
+                    )}
+                  </Link>
+                )}
               </aside>
 
               {/* CTA: full width on mobile, right-justified on desktop */}
@@ -418,34 +438,18 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
               <br />
               <em>to press.</em>
               <small className="block mt-2 font-mono not-italic text-[10.5px] tracking-[0.14em] uppercase text-ink-soft">
-                Live from the homelab
+                {nowMeta?.lastUpdated ? `Updated ${nowMeta.lastUpdated}` : "From the /now page"}
               </small>
+              <Link href="/now" className="block mt-3 font-mono not-italic text-[10.5px] tracking-[0.14em] uppercase text-ed-blue hover:text-ink">
+                The full log →
+              </Link>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-x-6 sm:gap-x-8 gap-y-7">
-              <PressItem eb="Shipping" tone="deploy">
-                <em className="not-italic">Ocheverse</em> · self-hosted runner in place
-              </PressItem>
-              <PressItem eb="Reading" tone="read">
-                <em className="not-italic">Working in Public</em> · Nadia Eghbal
-              </PressItem>
-              <PressItem eb="Listening" tone="listen">
-                Sons of Kemet, <em>My Queen Is Ada Eastman</em>
-              </PressItem>
-              <PressItem eb="Broken" tone="broken">
-                Homelab uplink · <em>40 KB/s and mad about it</em>
-              </PressItem>
-              <PressItem eb="Learning" tone="read">
-                Tailscale ACLs · rewriting from scratch
-              </PressItem>
-              <PressItem eb="Playing" tone="listen">
-                <em>Balatro</em> · still trying for the Blue Deck run
-              </PressItem>
-              <PressItem eb="Open PR" tone="deploy">
-                <em>ocheverse.ng</em> · Tailscale registry
-              </PressItem>
-              <PressItem eb="Thinking" tone="read">
-                Why my CV needs a &ldquo;systems I&rsquo;ve broken&rdquo; section.
-              </PressItem>
+              {press.map((item, i) => (
+                <PressItem key={i} eb={item.eb} tone={item.tone}>
+                  {item.text}
+                </PressItem>
+              ))}
             </div>
           </section>
 
@@ -460,9 +464,9 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
                 style={{ fontSize: "clamp(26px, 5.5vw, 58px)" }}
               >
                 A <em className="not-italic italic" style={{ color: "var(--blue)" }}>snake</em>, a{" "}
-                <em className="not-italic italic" style={{ color: "var(--green)" }}>2048</em>, and one{" "}
+                <em className="not-italic italic" style={{ color: "var(--green)" }}>2048</em>, and a{" "}
                 <em className="not-italic italic" style={{ color: "var(--red)" }}>guestbook</em>{" "}
-                nobody signs.
+                waiting for your name.
               </p>
             </div>
             <div className="flex gap-3 items-center">

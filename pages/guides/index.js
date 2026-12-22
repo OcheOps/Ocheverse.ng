@@ -1,6 +1,7 @@
 import Head from "next/head";
 import Link from "next/link";
 import { publishedGuides, draftGuides } from "../../data/guides";
+import { resources } from "../../data/siteData";
 
 export async function getStaticProps() {
   const strip = ({ body, ...rest }) => rest; // list page doesn't need the bodies
@@ -102,6 +103,32 @@ export default function Guides({ published, upcoming }) {
             </p>
           </section>
         )}
+
+        {/* Further reading: the study links that used to live on /resources */}
+        <section id="further-reading" className="pt-10 mt-10 border-t border-rule-strong scroll-mt-24">
+          <div className="mb-6 pb-3 border-b border-rule">
+            <div className="font-mono text-[10.5px] tracking-[0.16em] uppercase text-ink-soft mb-1">Not mine, but worth your time</div>
+            <h2 className="font-editorial italic font-normal m-0 leading-none tracking-tight" style={{ fontSize: "clamp(28px, 4vw, 38px)", color: "var(--red)" }}>
+              Further reading
+            </h2>
+          </div>
+          <ul className="list-none p-0 m-0 grid gap-x-10 md:grid-cols-2">
+            {resources.map((r) => (
+              <li key={r.id}>
+                <a
+                  href={r.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="ed-post group flex flex-col gap-1 py-4 border-b border-rule text-ink"
+                >
+                  <span className="font-mono text-[10.5px] tracking-[0.14em] uppercase text-ed-blue">{r.category}</span>
+                  <span className="ed-title-link font-editorial italic text-[19px] leading-tight self-start">{r.title} ↗</span>
+                  <span className="font-editorial text-ink-soft text-[14.5px] leading-snug">{r.desc}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
     </>
   );

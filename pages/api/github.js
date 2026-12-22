@@ -29,7 +29,7 @@ const PRIVATE_MESSAGES = [
   "If this repo was a movie, it'd be rated R for Restricted.",
   "I can neither confirm nor deny the existence of this repo.",
   "This is the repo I work on when nobody's watching.",
-  "Built different. Literally — you can't see the build.",
+  "Built different. Literally: you can't see the build.",
   "My lawyer said I shouldn't talk about this one.",
   "This repo has more secrets than my .env file.",
 ];

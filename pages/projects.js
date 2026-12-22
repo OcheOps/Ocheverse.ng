@@ -11,12 +11,12 @@ export default function Projects({ projects: live }) {
   return (
     <>
       <Head>
-        <title>Projects — David Gideon</title>
+        <title>Projects | David Gideon</title>
         <meta
           name="description"
-          content="Case studies: Clyra OSS, Infra Monitor, Passy and Paths-in-TECH — open-source cloud, observability and security tooling by David Gideon."
+          content="Case studies: Clyra OSS, Infra Monitor, Passy and Paths-in-TECH: open-source cloud, observability and security tooling by David Gideon."
         />
-        <meta property="og:title" content="Projects — David Gideon" />
+        <meta property="og:title" content="Projects | David Gideon" />
         <meta property="og:url" content="https://ocheverse.ng/projects" />
         <meta
           property="og:image"

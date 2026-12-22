@@ -165,7 +165,7 @@ export default function BlogPost({ post, relatedPosts = [] }) {
       <CopyCodeButton />
       <BackToTop />
       <Head>
-        <title>{post.title} — {post.sourceName} · Ocheverse</title>
+        <title>{post.title} | {post.sourceName} · Ocheverse</title>
         <meta name="description" content={post.excerpt} />
         <meta property="og:title" content={`${post.title} – ${post.sourceName}`} />
         <meta property="og:description" content={post.excerpt} />
@@ -310,7 +310,7 @@ export default function BlogPost({ post, relatedPosts = [] }) {
               dangerouslySetInnerHTML={{ __html: post.content }}
             />
 
-            {/* Subscribe popup — fires once the reader reaches this point */}
+            {/* Subscribe popup: fires once the reader reaches this point */}
             <SubscribePrompt
               source={post.source}
               sourceName={post.sourceName}
@@ -342,7 +342,7 @@ export default function BlogPost({ post, relatedPosts = [] }) {
               >
                 Subscribe to <em style={{ color: toneColor }}>{post.sourceName}</em>.
               </h3>
-              {/* Substack's signup embed — subscribe without leaving the site */}
+              {/* Substack's signup embed: subscribe without leaving the site */}
               <div className="border border-rule">
                 <iframe
                   src={`https://${post.source === "ocheverse" ? "ocheverse" : "bpur"}.substack.com/embed`}

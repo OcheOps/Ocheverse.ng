@@ -7,9 +7,9 @@ export default function Guestbook() {
   return (
     <>
       <Head>
-        <title>The Postbag — Ocheverse</title>
+        <title>The Postbag | Ocheverse</title>
         <meta name="description" content="Leave a note. Say hi. Share a thought. Sign the guestbook." />
-        <meta property="og:title" content="The Postbag — Ocheverse" />
+        <meta property="og:title" content="The Postbag | Ocheverse" />
         <meta property="og:description" content="Leave a note in the Ocheverse guestbook." />
       </Head>
 

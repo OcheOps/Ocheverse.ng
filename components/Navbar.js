@@ -72,7 +72,7 @@ export default function Navbar() {
                 <div className="hidden 2xl:flex gap-4 font-mono text-[10.5px] uppercase tracking-[0.12em] text-ink-soft">
                     <span>Est. <b className="text-ink font-medium">2024</b></span>
                     <span>·</span>
-                    <span>Lagos · <b className="text-ink font-medium">{todayShort || '—'}</b></span>
+                    <span>Lagos · <b className="text-ink font-medium">{todayShort || ''}</b></span>
                 </div>
 
                 {/* Brand */}

@@ -50,7 +50,7 @@ export async function getStaticProps() {
     console.warn("[home] BPUR feed unavailable:", e.message);
   }
 
-  // Featured post per publication — the hero can switch between them
+  // Featured post per publication: the hero can switch between them
   const featured = {
     ocheverse: ocheversePosts[0] || null,
     bpur: bpurPosts[0] || null,
@@ -146,12 +146,12 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
   return (
     <>
       <Head>
-        <title>Ocheverse — David Gideon</title>
+        <title>Ocheverse | David Gideon</title>
         <meta
           name="description"
-          content="Two publications, one author. Engineering war stories from Ocheverse and long-form essays on BPUR — by David Gideon, from Lagos."
+          content="Two publications, one author. Engineering war stories from Ocheverse and long-form essays on BPUR, by David Gideon, from Lagos."
         />
-        <meta property="og:title" content="Ocheverse — David Gideon" />
+        <meta property="og:title" content="Ocheverse | David Gideon" />
         <meta
           property="og:description"
           content="Two publications, one author. Engineering war stories from Ocheverse and long-form essays on BPUR."
@@ -201,7 +201,7 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
               className="ml-auto inline-flex items-center gap-2 text-ink hover:text-ed-blue transition-colors"
             >
               <span className="ed-live-dot" aria-hidden="true" />
-              Open to new roles — <span className="text-ed-blue">hire me →</span>
+              Open to new roles · <span className="text-ed-blue">hire me →</span>
             </Link>
           </div>
 
@@ -210,7 +210,7 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
             className="relative pt-10 sm:pt-16 pb-14 sm:pb-24"
             aria-labelledby="featured-title"
           >
-            {/* Tab picker — pick a cover story */}
+            {/* Tab picker: pick a cover story */}
             <TabPicker
               active={activeTab}
               onChange={setActiveTab}
@@ -219,7 +219,7 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
             />
 
             <div className="grid gap-y-6 sm:gap-y-8 lg:gap-y-7 gap-x-6 lg:gap-x-10 lg:grid-cols-[1fr_5fr_1fr] lg:[grid-template-areas:'kicker_headline_aside''kicker_headline_aside''meta_headline_cta']">
-              {/* floating issue number — only on very large screens where it can breathe */}
+              {/* floating issue number: only on very large screens where it can breathe */}
               <div
                 aria-hidden="true"
                 className="hidden xl:block absolute top-24 -right-4 font-editorial italic pointer-events-none select-none z-0"
@@ -301,7 +301,7 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
 
               {/* aside */}
               <aside className="lg:[grid-area:aside] flex flex-col gap-3 sm:gap-4 pt-3 relative z-[1]">
-                {/* Cross-feature card — link to the OTHER publication's latest */}
+                {/* Cross-feature card: link to the OTHER publication's latest */}
                 {otherPost && (
                   <Link
                     href={`/blog/${otherPost.source}/${otherPost.slug}`}
@@ -342,7 +342,7 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
                 </div>
               </aside>
 
-              {/* CTA — full width on mobile, right-justified on desktop */}
+              {/* CTA: full width on mobile, right-justified on desktop */}
               <Link
                 href={featuredHref}
                 className="lg:[grid-area:cta] lg:justify-self-end inline-flex items-center justify-center gap-2.5 font-mono text-[12px] sm:text-[11.5px] uppercase tracking-[0.14em] text-paper px-6 py-4 sm:py-3.5 rounded-full hover:-translate-y-0.5 transition-all w-full lg:w-fit relative z-[1]"
@@ -357,7 +357,7 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
           {/* ============ MARQUEE BAND ============ */}
           <div className="border-t border-rule-strong border-b border-rule py-3 flex items-center font-mono text-[10.5px] sm:text-[11px] uppercase tracking-[0.12em] text-ink-soft overflow-hidden">
             <span className="hidden sm:inline-block font-editorial italic text-[14px] normal-case tracking-normal text-ink pr-5 mr-5 border-r border-rule-strong whitespace-nowrap">
-              In this issue —
+              In this issue:
             </span>
             <div
               className="flex-1 overflow-hidden flex gap-10"
@@ -389,7 +389,7 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
               tone="ocheverse"
               name="Ocheverse"
               tag="Engineering · Weekly"
-              blurb="Main Branch Mayhem — war stories from distributed systems, DevOps, and the servers I broke on the way here."
+              blurb="Main Branch Mayhem: war stories from distributed systems, DevOps, and the servers I broke on the way here."
               posts={ocheverseLatest}
               total={totals?.ocheverse}
               archiveHref="/blog#ocheverse"
@@ -416,7 +416,7 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
             <div className="font-editorial italic text-[24px] sm:text-[26px] leading-none text-ink">
               As we go
               <br />
-              <em>to press —</em>
+              <em>to press.</em>
               <small className="block mt-2 font-mono not-italic text-[10.5px] tracking-[0.14em] uppercase text-ink-soft">
                 Live from the homelab
               </small>
@@ -429,7 +429,7 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
                 <em className="not-italic">Working in Public</em> · Nadia Eghbal
               </PressItem>
               <PressItem eb="Listening" tone="listen">
-                Sons of Kemet — <em>My Queen Is Ada Eastman</em>
+                Sons of Kemet, <em>My Queen Is Ada Eastman</em>
               </PressItem>
               <PressItem eb="Broken" tone="broken">
                 Homelab uplink · <em>40 KB/s and mad about it</em>
@@ -485,7 +485,7 @@ function TabPicker({ active, onChange, ocheversePost, bpurPost }) {
   ];
   return (
     <div className="flex flex-wrap items-center gap-2 sm:gap-3 mb-6 sm:mb-8 font-mono text-[10.5px] sm:text-[11px] uppercase tracking-[0.14em] text-ink-soft">
-      <span className="text-ink-soft">Cover story —</span>
+      <span className="text-ink-soft">Cover story:</span>
       <div className="flex gap-2" role="tablist" aria-label="Featured publication">
         {options.map((o) => {
           const isActive = active === o.id;
@@ -542,7 +542,7 @@ function Shelf({ tone, name, tag, blurb, posts, total, archiveHref }) {
       <ol className="list-none p-0 m-0 flex flex-col">
         {posts.length === 0 && (
           <li className="font-mono text-[11px] text-ink-soft py-6 border-t border-rule">
-            Nothing loaded — check back in a minute.
+            Nothing loaded yet. Check back in a minute.
           </li>
         )}
         {posts.map((p, i) => (

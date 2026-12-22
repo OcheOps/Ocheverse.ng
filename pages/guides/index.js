@@ -16,12 +16,12 @@ export default function Guides({ published, upcoming }) {
   return (
     <>
       <Head>
-        <title>Guides — Ocheverse</title>
+        <title>Guides | Ocheverse</title>
         <meta
           name="description"
           content="Hands-on guides to real infrastructure problems: self-hosted CI, Vault, Kubernetes, cloud cost and more, by David Gideon."
         />
-        <meta property="og:title" content="Guides — Ocheverse" />
+        <meta property="og:title" content="Guides | Ocheverse" />
         <meta property="og:url" content="https://ocheverse.ng/guides" />
         <meta property="og:image" content="https://ocheverse.ng/api/og?title=Guides&category=Ocheverse" />
         <meta name="twitter:card" content="summary_large_image" />

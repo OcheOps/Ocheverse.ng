@@ -57,9 +57,9 @@ export default function Music() {
   return (
     <>
       <Head>
-        <title>The Charts — Ocheverse</title>
+        <title>The Charts | Ocheverse</title>
         <meta name="description" content="What David Gideon has been listening to on Spotify." />
-        <meta property="og:title" content="The Charts — Ocheverse" />
+        <meta property="og:title" content="The Charts | Ocheverse" />
         <meta property="og:description" content="What I've been vibing to. Live from Spotify." />
       </Head>
 

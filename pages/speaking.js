@@ -8,12 +8,12 @@ export default function Speaking() {
   return (
     <>
       <Head>
-        <title>Speaking — David Gideon</title>
+        <title>Speaking | David Gideon</title>
         <meta
           name="description"
           content="Invite David Gideon to speak on platform engineering, cloud cost, DevSecOps and building a tech career from Nigeria."
         />
-        <meta property="og:title" content="Speaking — David Gideon" />
+        <meta property="og:title" content="Speaking | David Gideon" />
         <meta property="og:url" content="https://ocheverse.ng/speaking" />
         <meta
           property="og:image"
@@ -100,7 +100,7 @@ export default function Speaking() {
           </p>
         </section>
 
-        {/* Past talks — only once there are some */}
+        {/* Past talks: only once there are some */}
         {talks.length > 0 && (
           <section className="pt-10 pb-14 border-t border-rule-strong">
             <div className="mb-8 pb-3 border-b border-rule">

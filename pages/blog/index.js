@@ -99,12 +99,12 @@ export default function Blog({ ocheversePosts, bpurPosts }) {
   return (
     <>
       <Head>
-        <title>Archive — Ocheverse</title>
+        <title>Archive | Ocheverse</title>
         <meta
           name="description"
           content="The full archive: engineering war stories from Ocheverse and long-form essays from BPUR."
         />
-        <meta property="og:title" content="Archive — Ocheverse" />
+        <meta property="og:title" content="Archive | Ocheverse" />
         <meta property="og:description" content="Engineering stories, essays, and everything in between." />
         <meta property="og:url" content="https://ocheverse.ng/blog" />
         <meta
@@ -141,7 +141,7 @@ export default function Blog({ ocheversePosts, bpurPosts }) {
               className="ed-headline m-0"
               style={{ fontSize: "clamp(50px, 8.5vw, 120px)", lineHeight: 0.95 }}
             >
-              The <em style={{ color: "var(--blue)" }}>Ocheverse</em> Archives —
+              The <em style={{ color: "var(--blue)" }}>Ocheverse</em> Archives:
               <br />
               <span style={{ color: "var(--ink-soft)" }}>engineering</span>,{" "}
               <em style={{ color: "var(--red)" }}>essays</em>, and everything in between.
@@ -164,7 +164,7 @@ export default function Blog({ ocheversePosts, bpurPosts }) {
         <div className="flex flex-wrap items-center gap-4 md:gap-6 py-4 border-y border-rule-strong font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">
           {/* Publication filter */}
           <div className="flex items-center gap-2">
-            <span>Filed under —</span>
+            <span>Filed under:</span>
             {[
               { id: "all", label: "Both" },
               { id: "ocheverse", label: "Ocheverse" },
@@ -186,7 +186,7 @@ export default function Blog({ ocheversePosts, bpurPosts }) {
 
           {/* Sort */}
           <div className="flex items-center gap-2">
-            <span>Sort —</span>
+            <span>Sort:</span>
             {[
               { id: "newest", label: "Newest" },
               { id: "oldest", label: "Oldest" },
@@ -243,7 +243,7 @@ export default function Blog({ ocheversePosts, bpurPosts }) {
               tone="ocheverse"
               name="Ocheverse"
               tag="Engineering · Weekly"
-              blurb="Main Branch Mayhem — war stories from distributed systems, DevOps, and the servers I broke on the way here."
+              blurb="Main Branch Mayhem: war stories from distributed systems, DevOps, and the servers I broke on the way here."
               posts={visibleOche}
               total={filteredOche.length}
               rawTotal={ocheversePosts.length}
@@ -282,8 +282,8 @@ export default function Blog({ ocheversePosts, bpurPosts }) {
               className="ed-headline m-0"
               style={{ fontSize: "clamp(28px, 4.4vw, 52px)", lineHeight: 0.98 }}
             >
-              Get new posts in your inbox<br />
-              — <em style={{ color: "var(--blue)" }}>weekly-ish</em>, always <em style={{ color: "var(--green)" }}>free</em>.
+              Get new posts in your inbox,<br />
+              <em style={{ color: "var(--blue)" }}>weekly-ish</em> and always <em style={{ color: "var(--green)" }}>free</em>.
             </h2>
           </div>
           <div className="flex flex-wrap gap-3">

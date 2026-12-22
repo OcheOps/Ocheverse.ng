@@ -25,12 +25,12 @@ export default function Resources() {
   return (
     <>
       <Head>
-        <title>The Vault — Ocheverse</title>
+        <title>The Vault | Ocheverse</title>
         <meta
           name="description"
           content="A curated vault of DevOps study guides, cheatsheets, and roadmaps."
         />
-        <meta property="og:title" content="The Vault — Ocheverse" />
+        <meta property="og:title" content="The Vault | Ocheverse" />
         <meta
           property="og:description"
           content="A curated vault of DevOps study guides, cheatsheets, and roadmaps."
@@ -52,7 +52,7 @@ export default function Resources() {
           <div>
             <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink-soft mb-4 flex items-center gap-3">
               <span className="w-11 h-0.5 bg-ink inline-block" />
-              Filed under — Resources
+              Filed under: Resources
             </div>
             <h1
               className="ed-headline m-0"
@@ -64,14 +64,14 @@ export default function Resources() {
             </h1>
           </div>
           <p className="font-editorial italic text-ink-soft text-[16px] leading-relaxed max-w-[36ch]">
-            A curated shelf of study guides, cheat sheets, roadmaps, and receipts — the ones I keep coming back to.
+            A curated shelf of study guides, cheat sheets, roadmaps, and receipts: the ones I keep coming back to.
           </p>
         </section>
 
         {/* Filter strip */}
         <div className="flex flex-wrap items-center gap-4 md:gap-6 py-4 border-y border-rule-strong font-mono text-[11px] uppercase tracking-[0.12em] text-ink-soft">
           <div className="flex flex-wrap items-center gap-2">
-            <span>Section —</span>
+            <span>Section:</span>
             {categories.map((cat) => (
               <button
                 key={cat}

@@ -26,7 +26,7 @@ export default function Footer() {
 
                 {/* Right: elsewhere */}
                 <div className="md:justify-self-end font-mono text-[10.5px] uppercase tracking-[0.14em] text-ink-soft">
-                    <div className="mb-2 text-ink">Elsewhere —</div>
+                    <div className="mb-2 text-ink">Elsewhere</div>
                     <ul className="grid grid-cols-2 gap-x-6 gap-y-1.5 list-none p-0 m-0">
                         <li>
                             <a href="https://github.com/OcheOps" target="_blank" rel="noreferrer" className="hover:text-ed-blue transition-colors">GitHub</a>

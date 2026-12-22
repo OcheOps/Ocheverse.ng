@@ -21,7 +21,7 @@ function writePref(source, state) {
   try {
     localStorage.setItem(storageKey(source), JSON.stringify({ state, at: Date.now() }));
   } catch {
-    /* storage unavailable (private mode etc.) — popup just won't remember */
+    /* storage unavailable (private mode etc.): popup just won't remember */
   }
 }
 
@@ -162,7 +162,7 @@ export default function SubscribePrompt({ source, sourceName, toneColor }) {
               </p>
             </div>
 
-            {/* Substack's own signup form — readers never leave the site */}
+            {/* Substack's own signup form: readers never leave the site */}
             <div className="mx-6 sm:mx-8 mb-5 border border-rule">
               <iframe
                 src={`https://${source}.substack.com/embed`}

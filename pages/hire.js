@@ -52,12 +52,12 @@ export default function Hire({ projects: liveProjects, postCounts, credlyCount }
   return (
     <>
       <Head>
-        <title>Hire David Gideon — Cloud & Platform Engineer</title>
+        <title>Hire David Gideon | Cloud & Platform Engineer</title>
         <meta
           name="description"
           content="Cloud & platform engineer, solutions architect and DevSecOps engineer. 75% faster deploys, 50% lower cloud spend, 15 cloud certifications. Open to remote, hybrid, on-site and relocation."
         />
-        <meta property="og:title" content="Hire David Gideon — Cloud & Platform Engineer" />
+        <meta property="og:title" content="Hire David Gideon | Cloud & Platform Engineer" />
         <meta
           property="og:description"
           content="Platform engineering, solutions architecture and DevSecOps. Open to roles worldwide."
@@ -100,7 +100,7 @@ export default function Hire({ projects: liveProjects, postCounts, credlyCount }
             </h1>
             <p className="font-editorial italic text-ink-soft text-[17px] leading-relaxed mt-6 mb-0 max-w-[56ch]">
               {profile.name}: {profile.headline}. Five-plus years across regulated financial services,
-              government infrastructure and AWS partner consulting — and I write about all of it in public.
+              government infrastructure and AWS partner consulting, and I write about all of it in public.
             </p>
           </div>
 
@@ -202,7 +202,7 @@ export default function Hire({ projects: liveProjects, postCounts, credlyCount }
                 </div>
                 <div>
                   <div className="font-editorial italic text-ink text-[21px] leading-tight">
-                    {e.role} <span className="text-ink-soft">—</span>{" "}
+                    {e.role} <span className="text-ink-soft not-italic">at</span>{" "}
                     <span className="not-italic font-editorial">{e.company}</span>
                   </div>
                   <p className="font-editorial text-ink-soft text-[15px] leading-relaxed mt-1.5 mb-0 max-w-[70ch]">

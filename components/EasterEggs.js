@@ -103,7 +103,7 @@ export default function EasterEggs() {
   // Console easter egg
   useEffect(() => {
     console.log(
-      '%c🔥 Ocheverse %c\n\nYou found the console. Respect.\nTry tapping the logo 5 times. Or the Konami Code.\n\n— David Gideon',
+      '%c🔥 Ocheverse %c\n\nYou found the console. Respect.\nTry tapping the logo 5 times. Or the Konami Code.\n\nSigned, David Gideon',
       'font-size:24px;font-weight:bold;color:#10b981;',
       'font-size:13px;color:#9ca3af;'
     );

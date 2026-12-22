@@ -5,9 +5,9 @@ export default function Stack() {
   return (
     <>
       <Head>
-        <title>The Toolkit — Ocheverse</title>
+        <title>The Toolkit | Ocheverse</title>
         <meta name="description" content="The tools and technologies David Gideon works with day to day." />
-        <meta property="og:title" content="The Toolkit — Ocheverse" />
+        <meta property="og:title" content="The Toolkit | Ocheverse" />
         <meta property="og:description" content="The tools and technologies David Gideon works with day to day." />
       </Head>
 
@@ -26,7 +26,7 @@ export default function Stack() {
           <div>
             <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink-soft mb-4 flex items-center gap-3">
               <span className="w-11 h-0.5 bg-ink inline-block" />
-              Filed under — Stack
+              Filed under: Stack
             </div>
             <h1
               className="ed-headline m-0"
@@ -38,7 +38,7 @@ export default function Stack() {
             </h1>
           </div>
           <p className="font-editorial italic text-ink-soft text-[16px] leading-relaxed max-w-[36ch]">
-            DevOps · Platform engineering · Solutions architecture. Nothing here is theoretical — it&rsquo;s all in production somewhere.
+            DevOps · Platform engineering · Solutions architecture. Nothing here is theoretical. It&rsquo;s all in production somewhere.
           </p>
         </section>
 

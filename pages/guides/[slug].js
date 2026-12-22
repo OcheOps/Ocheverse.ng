@@ -27,7 +27,7 @@ export default function Guide({ guide }) {
     <>
       <ReadingProgress />
       <Head>
-        <title>{guide.title} — Ocheverse Guides</title>
+        <title>{guide.title} | Ocheverse Guides</title>
         <meta name="description" content={guide.summary} />
         {guide.draft && <meta name="robots" content="noindex, nofollow" />}
         <meta property="og:title" content={guide.title} />
@@ -46,7 +46,7 @@ export default function Guide({ guide }) {
         {guide.draft && (
           <div className="mt-2 mb-2 px-4 py-3 border border-dashed font-mono text-[11px] uppercase tracking-[0.12em]"
             style={{ borderColor: "var(--red)", color: "var(--red)" }}>
-            Draft — not listed or indexed yet. Set <code>draft: false</code> in data/guides.js to publish.
+            Draft: not listed or indexed yet. Set <code>draft: false</code> in data/guides.js to publish.
           </div>
         )}
 

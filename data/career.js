@@ -1,5 +1,5 @@
 // Single source of truth for /hire, /projects, /speaking.
-// Facts mirror public/David_Gideon_CV.pdf — update both together.
+// Facts mirror public/David_Gideon_CV.pdf: update both together.
 
 export const profile = {
   name: "David Gideon",
@@ -182,7 +182,7 @@ export const certifications = [
   },
 ];
 
-// Talks given. Empty until the first one — the /speaking page handles that honestly.
+// Talks given. Empty until the first one: the /speaking page handles that honestly.
 export const talks = [];
 
 export const speakingTopics = [

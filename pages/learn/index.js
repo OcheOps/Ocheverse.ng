@@ -45,12 +45,12 @@ export default function Learn() {
   return (
     <>
       <Head>
-        <title>Classes — Come Learn With Oche</title>
+        <title>Classes | Come Learn With Oche</title>
         <meta
           name="description"
           content={`Beginner-friendly cloud & DevOps classes with Oche. ${SCHEDULE.when}. Group class ${PLANS[0].price}, 1-on-1 ${PLANS[1].price}.`}
         />
-        <meta property="og:title" content="Come Learn With Oche — Cloud & DevOps classes" />
+        <meta property="og:title" content="Come Learn With Oche | Cloud & DevOps classes" />
         <meta property="og:url" content="https://ocheverse.ng/learn" />
         <meta property="og:image" content="https://ocheverse.ng/api/og?title=Come%20Learn%20With%20Oche&category=Classes" />
         <meta name="twitter:card" content="summary_large_image" />

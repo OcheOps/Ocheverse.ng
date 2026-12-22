@@ -16,7 +16,7 @@ const FALLBACK = {
       title: "Building",
       icon: "🔧",
       items: [
-        "Scaling Ocheverse.ng — my personal engineering hub",
+        "Scaling Ocheverse.ng, my personal engineering hub",
         "Self-hosted infrastructure: monitoring, VPN tunnels, and secret management with HashiCorp Vault",
         "Open source CLI tools in Go",
       ],
@@ -34,8 +34,8 @@ const FALLBACK = {
       title: "Reading",
       icon: "📖",
       items: [
-        "Designing Data-Intensive Applications — Martin Kleppmann",
-        "The Staff Engineer's Path — Tanya Reilly",
+        "Designing Data-Intensive Applications by Martin Kleppmann",
+        "The Staff Engineer's Path by Tanya Reilly",
       ],
     },
     {
@@ -50,7 +50,7 @@ const FALLBACK = {
       title: "Life",
       icon: "⚡",
       items: [
-        "Liverpool FC — through thick and thin",
+        "Liverpool FC, through thick and thin",
         "Finding stillness in the terminal",
         "Trying to touch grass occasionally",
       ],
@@ -92,9 +92,9 @@ export default function Now({ data }) {
   return (
     <>
       <Head>
-        <title>Now — Ocheverse</title>
-        <meta name="description" content="What David Gideon is focused on right now — building, learning, reading, listening." />
-        <meta property="og:title" content="Now — Ocheverse" />
+        <title>Now | Ocheverse</title>
+        <meta name="description" content="What David Gideon is focused on right now: building, learning, reading, listening." />
+        <meta property="og:title" content="Now | Ocheverse" />
         <meta property="og:description" content="A living log of what I'm focused on right now." />
         <meta property="og:url" content="https://ocheverse.ng/now" />
         <meta property="og:image" content="https://ocheverse.ng/api/og?title=What%20I%27m%20focused%20on%20right%20now&category=Now" />
@@ -220,7 +220,7 @@ export default function Now({ data }) {
 
         <div className="pt-10 text-center">
           <p className="font-editorial italic text-ink-soft text-[15px] leading-relaxed max-w-[48ch] mx-auto">
-            This page is a living document — I update it whenever the focus shifts. Come back in a week and it will read differently.
+            This page is a living document. I update it whenever the focus shifts. Come back in a week and it will read differently.
           </p>
         </div>
       </div>

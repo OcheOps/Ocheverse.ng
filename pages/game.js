@@ -6,7 +6,7 @@ export default function Game() {
     return (
         <>
             <Head>
-                <title>The Arcade — Snake · Ocheverse</title>
+                <title>The Arcade · Snake | Ocheverse</title>
                 <meta name="description" content="Bored? Kill some latency with a quick game of Snake." />
             </Head>
 
@@ -32,7 +32,7 @@ export default function Game() {
                     <div>
                         <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink-soft mb-4 flex items-center gap-3">
                             <span className="w-11 h-0.5 bg-ink inline-block" />
-                            Filed under — Arcade
+                            Filed under: Arcade
                         </div>
                         <h1
                             className="ed-headline m-0"
@@ -71,7 +71,7 @@ export default function Game() {
                         </Link>
                     </div>
 
-                    {/* Arcade screen — dark inset panel */}
+                    {/* Arcade screen: dark inset panel */}
                     <div
                         className="mx-auto max-w-[640px] p-6 sm:p-10 flex flex-col items-center"
                         style={{

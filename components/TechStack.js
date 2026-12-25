@@ -36,7 +36,7 @@ const TECH = [
   // Security
   { name: 'HashiCorp Vault', icon: '🔐', category: 'Security' },
   { name: 'Kyverno', icon: '🛡️', category: 'Security', detail: 'K8s policy engine' },
-  { name: 'DevSecOps', icon: '🔒', category: 'Security', detail: 'ISO 27001, CEH knowledge' },
+  { name: 'DevSecOps', icon: '🔒', category: 'Security', detail: 'ISO 27001, Ethical Hacker (Cisco Networking Academy)' },
 
   // Networking
   { name: 'Networking', icon: '🌐', category: 'Networking', detail: 'TCP/IP, routing, NAT, DNS' },

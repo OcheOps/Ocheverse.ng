@@ -59,7 +59,7 @@ export const experience = [
       "Joined as Solutions Architect in November 2025 and was promoted to Technical Lead and Senior Solutions Architect from January 2027. Lead architecture on seven client engagements; led an FMCG client's migration from Google Cloud to AWS and designed a RAG system on Amazon Bedrock for it, saving about $3,000 a month.",
   },
   {
-    role: "Solutions Architect / DevOps Engineer",
+    role: "Solutions Architect and DevOps Engineer",
     company: "Coronation Group",
     dates: "Jan 2025 – Jan 2026",
     type: "Full-time",
@@ -137,8 +137,8 @@ export const certifications = [
   {
     group: "Architecture & strategy",
     items: [
-      { issuer: "AWS", name: "Solutions Architect – Professional", date: "Mar 2026", verify: "https://www.credly.com/badges/1d840d8b-82ee-4396-aec2-ae0335ad148e" },
-      { issuer: "AWS", name: "Advanced Networking – Specialty", date: "Sep 2026", verify: "https://www.credly.com/badges/450a28ac-e6d5-4bc7-90e7-e8d02f50bb94" },
+      { issuer: "AWS", name: "Solutions Architect Professional", date: "Mar 2026", verify: "https://www.credly.com/badges/1d840d8b-82ee-4396-aec2-ae0335ad148e" },
+      { issuer: "AWS", name: "Advanced Networking Specialty", date: "Sep 2026", verify: "https://www.credly.com/badges/450a28ac-e6d5-4bc7-90e7-e8d02f50bb94" },
       { issuer: "AWS", name: "AI Business Strategist", date: "Oct 2026", verify: "https://www.credly.com/badges/9736af63-f73a-4de7-879a-c9e01d37be98" },
       { issuer: "Google Cloud", name: "Professional Cloud Architect", date: "Jan 2026", verify: "https://www.credly.com/badges/0fc7b78e-f826-4846-95c1-4182212829f5" },
       { issuer: "Microsoft", name: "Azure Solutions Architect Expert", date: "Mar 2026" },
@@ -150,9 +150,9 @@ export const certifications = [
       { issuer: "Microsoft", name: "Azure Network Engineer Associate", date: "May 2026" },
       { issuer: "Microsoft", name: "Azure Administrator Associate", date: "Mar 2025" },
       { issuer: "Microsoft", name: "Azure Developer Associate", date: "Mar 2025" },
-      { issuer: "Oracle", name: "OCI Multicloud Architect Professional", date: "Oct 2025" },
-      { issuer: "Oracle", name: "OCI Architect", date: "Oct 2025" },
-      { issuer: "AWS", name: "Solutions Architect – Associate", date: "Jul 2025", verify: "https://www.credly.com/badges/b482cf4f-a96c-4758-892f-25ca6d575abc" },
+      { issuer: "Oracle", name: "Multicloud Architect Professional", date: "Oct 2025" },
+      { issuer: "Oracle", name: "Architect Professional", date: "Oct 2025" },
+      { issuer: "AWS", name: "Solutions Architect Associate", date: "Jul 2025", verify: "https://www.credly.com/badges/b482cf4f-a96c-4758-892f-25ca6d575abc" },
     ],
   },
   {

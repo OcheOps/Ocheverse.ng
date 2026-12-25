@@ -31,7 +31,7 @@ export default function Guides({ published, upcoming }) {
       <div className="relative max-w-[1240px] mx-auto px-5 sm:px-10 pt-6 pb-24">
         <div className="flex flex-wrap items-baseline justify-between gap-4 py-3 border-y border-rule font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft">
           <div>
-            The Field Guides · <b className="text-ink font-medium">Hands-on, from real incidents</b>
+            The Field Guides · <b className="text-ink font-medium">Hands-on, from real problems</b>
           </div>
           <Link href="/learn" className="text-ink hover:text-ed-blue">Prefer a live class? →</Link>
         </div>

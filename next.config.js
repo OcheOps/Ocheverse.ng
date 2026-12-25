@@ -23,7 +23,8 @@ const nextConfig = {
   async redirects() {
     return [
       // Old CV URL (misspelled name): keep existing links working
-      { source: '/DavidGideonNdfrekeabasi.pdf', destination: '/David_Gideon_CV.pdf', permanent: true },
+      { source: '/DavidGideonNdfrekeabasi.pdf', destination: '/david-gideon-cv.pdf', permanent: true },
+      { source: '/David_Gideon_CV.pdf', destination: '/david-gideon-cv.pdf', permanent: true },
       // /resources was folded into /guides (Further reading)
       { source: '/resources', destination: '/guides#further-reading', permanent: true },
     ];

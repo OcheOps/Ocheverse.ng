@@ -1,9 +1,9 @@
 // Single source of truth for /hire, /projects, /speaking.
-// Facts mirror public/David_Gideon_CV.pdf: update both together.
+// Facts mirror public/david-gideon-cv.pdf (web copy of the Senior Solutions Architect CV): update both together.
 
 export const profile = {
   name: "David Gideon",
-  headline: "Cloud & Platform Engineer · Solutions Architect · DevSecOps",
+  headline: "Technical Lead and Senior Solutions Architect, Cumulus HQ (AWS Advanced Partner)",
   location: "Lagos, Nigeria",
   availability: "Open to remote, hybrid and on-site roles · Open to relocation",
   rolesSought: [
@@ -15,7 +15,7 @@ export const profile = {
   email: "ocheworks@gmail.com",
   linkedin: "https://www.linkedin.com/in/gideonodavid/",
   github: "https://github.com/OcheOps",
-  cv: "/David_Gideon_CV.pdf",
+  cv: "/david-gideon-cv.pdf",
   // Set to a Cal.com / Calendly URL to show a "Book a call" button
   bookingUrl: "https://cal.com/oche-wur6t1",
   certificationsUrl: "https://www.linkedin.com/in/gideonodavid/details/certifications/",
@@ -36,43 +36,27 @@ export const impact = [
     where: "Coronation Group",
   },
   {
-    value: "100+",
-    label: "CI/CD pipelines secured",
-    detail: "SAST, DAST, dependency and policy checks for 20+ engineers",
-    where: "Fusion Intelligence",
+    value: "$3,000",
+    label: "saved a month",
+    detail: "About $3,000 a month, migrating an FMCG client from Google Cloud to AWS with a RAG system on Amazon Bedrock",
+    where: "Cumulus HQ · AWS Advanced Partner",
   },
   {
     value: "7",
     label: "client engagements",
-    detail: "Fintech, government, FMCG, healthtech and education",
+    detail: "Fintech, government, healthtech, FMCG and edtech",
     where: "Cumulus HQ · AWS Advanced Partner",
   },
 ];
 
 export const experience = [
   {
-    role: "Solutions Architect",
+    role: "Technical Lead and Senior Solutions Architect",
     company: "Cumulus HQ (AWS Advanced Partner)",
-    dates: "Jan 2026 – Present",
-    type: "Concurrent consulting",
-    summary:
-      "Cloud architecture across 7 client engagements; designed an Amazon Bedrock RAG solution with ~$3,000 in initial operational savings.",
-  },
-  {
-    role: "Solutions Architect & Engineering Lead",
-    company: "Metcore Digital Technologies",
-    dates: "Jan 2026 – Present",
-    type: "Concurrent consulting",
-    summary:
-      "Architecture and infrastructure-as-code guidance for a 20-engineer organization; distributed-system and CI/CD reviews.",
-  },
-  {
-    role: "DevSecOps Engineer",
-    company: "Fusion Intelligence",
-    dates: "Jan 2024 – Present",
+    dates: "Nov 2025 – Present",
     type: "Full-time",
     summary:
-      "Security checks across 100+ pipelines; Go tooling that cut security review from days to minutes; ~30% lower infra costs.",
+      "Joined as Solutions Architect in November 2025 and was promoted to Technical Lead and Senior Solutions Architect from January 2027. Lead architecture on seven client engagements; led an FMCG client's migration from Google Cloud to AWS and designed a RAG system on Amazon Bedrock for it, saving about $3,000 a month.",
   },
   {
     role: "Solutions Architect / DevOps Engineer",
@@ -80,21 +64,21 @@ export const experience = [
     dates: "Jan 2025 – Jan 2026",
     type: "Full-time",
     summary:
-      "AWS/Azure hybrid cloud for regulated financial services; 75% faster deploys, 50% lower cloud spend; led a platform sub-team of 3.",
+      "Hybrid cloud architecture across AWS and Azure for regulated financial systems; cut deployment time from about 3 hours to 45 minutes and monthly cloud spend from about $6,000 to $3,000.",
   },
   {
-    role: "Systems & Network Administrator",
+    role: "System Network Administrator",
     company: "Nigerian Ports Authority",
     dates: "Nov 2023 – Oct 2024",
     type: "Professional experience",
-    summary: "Enterprise systems and network infrastructure; configuration automation and firewall/VPN controls.",
+    summary: "Kept multi-site data centres at 99.99% uptime; automated configuration management with Ansible and hardened the firewall and VPN perimeter.",
   },
   {
     role: "DevOps Engineer",
     company: "Redeemer’s University",
     dates: "Oct 2022 – Aug 2023",
     type: "Contract",
-    summary: "Containerized workloads; reusable provisioning with Docker, Kubernetes and Terraform.",
+    summary: "Moved backend systems into Docker and Kubernetes, and wrote reusable Terraform modules for provisioning.",
   },
 ];
 

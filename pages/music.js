@@ -97,7 +97,7 @@ export default function Music() {
             </h1>
           </div>
           <p className="font-editorial italic text-ink-soft text-[16px] leading-relaxed max-w-[36ch]">
-            The unofficial soundtrack of every incident, essay, and Terraform apply.
+            The unofficial soundtrack of every outage, essay, and Terraform apply.
           </p>
         </section>
 

@@ -128,7 +128,7 @@ cache-to: type=inline`,
       },
       { h2: "Pull, don’t push" },
       {
-        p: "If the Vault server pushes backups to the homelab, it needs write access there, and a compromised server could delete them. Turn it around: the homelab pulls. The server holds no credentials for the backup machine at all.",
+        p: "If the Vault server pushes backups to the homelab, it needs write access there, which means the server could also delete them. Turn it around: the homelab pulls. The server holds no credentials for the backup machine at all.",
       },
       { h2: "1. A key that can only do one thing" },
       {

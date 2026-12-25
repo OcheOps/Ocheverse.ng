@@ -186,9 +186,10 @@ export default function Home({ featured, ocheverseLatest, bpurLatest, totals, ma
               alternateName: "OcheOps",
               url: "https://ocheverse.ng",
               image: "https://ocheverse.ng/profile.jpg",
-              jobTitle: "Cloud & Platform Engineer, Solutions Architect, DevSecOps",
+              jobTitle: "Technical Lead and Senior Solutions Architect",
+              worksFor: { "@type": "Organization", name: "Cumulus HQ" },
               description:
-                "DevOps engineer & infrastructure storyteller. Two publications, one author.",
+                "Senior solutions architect & infrastructure storyteller. Two publications, one author.",
               sameAs: [
                 "https://github.com/OcheOps",
                 "https://www.linkedin.com/in/gideonodavid/",

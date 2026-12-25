@@ -52,20 +52,20 @@ export default function Hire({ projects: liveProjects, postCounts, credlyCount }
   return (
     <>
       <Head>
-        <title>Hire David Gideon | Cloud & Platform Engineer</title>
+        <title>Hire David Gideon | Senior Solutions Architect</title>
         <meta
           name="description"
-          content="Cloud & platform engineer, solutions architect and DevSecOps engineer. 75% faster deploys, 50% lower cloud spend, 15 cloud certifications. Open to remote, hybrid, on-site and relocation."
+          content="Technical lead and senior solutions architect at Cumulus HQ, an AWS Advanced Partner. Deployments cut from about 3 hours to 45 minutes, cloud spend cut in half, 15 cloud certifications. Open to remote work or relocation."
         />
-        <meta property="og:title" content="Hire David Gideon | Cloud & Platform Engineer" />
+        <meta property="og:title" content="Hire David Gideon | Senior Solutions Architect" />
         <meta
           property="og:description"
-          content="Platform engineering, solutions architecture and DevSecOps. Open to roles worldwide."
+          content="Technical lead and senior solutions architect at Cumulus HQ (AWS Advanced Partner). Open to remote work or relocation."
         />
         <meta property="og:url" content="https://ocheverse.ng/hire" />
         <meta
           property="og:image"
-          content="https://ocheverse.ng/api/og?title=Hire%20David%20Gideon&category=Cloud%20%26%20Platform%20Engineer"
+          content="https://ocheverse.ng/api/og?title=Hire%20David%20Gideon&category=Senior%20Solutions%20Architect"
         />
         <meta name="twitter:card" content="summary_large_image" />
       </Head>
@@ -124,7 +124,7 @@ export default function Hire({ projects: liveProjects, postCounts, credlyCount }
         </section>
 
         {/* CTAs */}
-        <div className="flex flex-wrap gap-3 pb-14">
+        <div className="flex flex-wrap gap-3 pb-4">
           <a
             href={profile.cv}
             download
@@ -165,6 +165,9 @@ export default function Hire({ projects: liveProjects, postCounts, credlyCount }
             GitHub ↗
           </a>
         </div>
+        <p className="font-editorial italic text-ink-soft text-[15.5px] leading-relaxed m-0 pb-14 max-w-[60ch]">
+          I also lead information security and DevOps work. Full CV on request.
+        </p>
 
         {/* ============ IMPACT ============ */}
         <Section eyebrow="Track record" title="In numbers" tone="var(--blue)">
